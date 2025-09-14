@@ -30,7 +30,7 @@ A Laravel-based application for managing products and categories with support fo
 ## Requirements
 
 - PHP >= 8.1
-- MySQL / SQLite
+- MySQL 
 - Node.js >= 20 (for Vite and frontend assets)
 - Composer
 - Optional: npm or yarn for frontend
